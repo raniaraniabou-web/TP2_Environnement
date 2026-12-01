@@ -1,0 +1,11 @@
+=== RESULTATS DE L'ANALYSE DE LA QUALITE DE L'AIR ===
+Nombre d'observations : 12
+Nombre de colonnes : 6
+Temperature maximale : 26 °C
+PM2.5 maximale : 32 ug/m3
+PM2.5 minimale : 10 ug/m3
+PM2.5 moyenne : 19.58 ug/m3
+Ecart-type PM2.5 : 6.28 ug/m3
+Coefficient de correlation : 0.3892
+Modele : PM2.5 = 0.8684 * Temperature + 0.9123
+Estimation PM2.5 pour 25 °C : 22.62 ug/m3
